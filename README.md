@@ -9,3 +9,6 @@ bowl status: empty. this is your final notice before I sit on your face at dawn.
 The cat texts like a collections agency: lowercase, terse, and threatening the classic dawn face-sit as enforcement. Write it out via `OUTPUT_DIR=/tmp/out python3 main.py`.
 
 80 characters · sha256 `e169daf19a6c3abb37ce5c805d36914334e38995e532a79ae773f0da7447574e`
+
+Angle: debt-collector menace in lowercase, because cats never waste capitalization on staff.
+Trade-off: brevity beats cuteness here; one soft word would defuse the dawn ultimatum.
